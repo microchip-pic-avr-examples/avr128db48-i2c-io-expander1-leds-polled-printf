@@ -18,9 +18,9 @@
                 "semverRange": "^3.0.0"
             }
         ],
-         "dfp": {
-            "name": "PIC18F-Q_DFP",
-            "semverRange": "^3.0.0"
+        "dfp": {
+            "name": "AVR-Dx_DFP",
+            "semverRange": "^2.7.321"
         },
         "configurator": {
             "name": "MCC",
