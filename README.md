@@ -21,7 +21,7 @@ The example implements an LED chaser, incrementing the binary number on the lowe
 The polled implementation simply uses a delay, first of 100 ms then the delay period is changed to 1s once the LED chaser is finished.  The hex and binary values of the I/O expander pins are displayed as a printf message over the Universal Asynchronous Receiver and Transmitter (UART).
 
 ## Operation
-When running the application using the [MPLAB® Data Visualizer](https://www.microchip.com/en-us/tools-resources/debug/mplab-data-visualizer "MPLAB® Data Visualizer"), you should see something similar to the following. 
+When running the application using the [MPLAB® Data Visualizer](https://www.microchip.com/en-us/tools-resources/debug/mplab-data-visualizer "MPLAB® Data Visualizer"), something similar to the following should display: 
 
 ![alt text](images/avr128db48-i2c-io-expander1-leds-polled-printf_avrDB.png)
 **Note:** the delta 103 ms in the B and the 1.21 s in the C columns, respectively of the time plot. The difference from 100 ms, is simply due to the positioning of the cursor. 
