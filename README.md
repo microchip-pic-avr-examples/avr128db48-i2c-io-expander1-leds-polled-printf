@@ -14,7 +14,7 @@ The [I<sup>2</sup>C Host IO Expander 1 - LEDs Example](https://onlinedocs.microc
 ), of the [MCC Melody I<sup>2</sup>C Example Component (for the Curiosity Nano Explorer)](https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=I2C.HOST.EXAMPLE.COMPONENT&version=latest&redirect=true "MCC Melody I<sup>2</sup>C Example Component for the Curiosity Nano Explorer"
 ), is used here in the Polled implementation, with the Printf visualization. 
 
-![alt text](images\avr128db48-i2c-io-expander1-leds-polled-printf_avrDB_intro.png)
+![alt text](images/avr128db48-i2c-io-expander1-leds-polled-printf_avrDB_intro.png)
 
 The example implements an LED chaser, incrementing the binary number on the lower six LEDs every 100 ms. Once the six active-low LEDs are all on, the pattern changes to toggle all eight LEDs every second.
 
@@ -24,12 +24,14 @@ The polled implementation simply uses a delay, first of 100 ms then the delay pe
 When running the application using the [MPLAB® Data Visualizer](https://www.microchip.com/en-us/tools-resources/debug/mplab-data-visualizer "MPLAB® Data Visualizer"), something similar to the following should display: 
 
 ![alt text](images/avr128db48-i2c-io-expander1-leds-polled-printf_avrDB.png)
+
 **Note:** the delta 103 ms in the B and the 1.21 s in the C columns, respectively of the time plot. The difference from 100 ms, is simply due to the positioning of the cursor. 
 
 ## Setup
 The image below outlines the complete MPLAB Code Configurator (MCC) Melody configuration, including all the selected tasks implemented in this example, as seen in the MCC Melody Builder.
 
 ![alt text](images/avr128db48-i2c-io-expander1-leds-polled-printf_avrDB_configuration.png)
+
 ![alt text](images/avr128db48-i2c-io-expander1-leds-polled-printf_avrDB_configuration_pins.png)
 
 
